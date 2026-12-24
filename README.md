@@ -10,7 +10,7 @@
 
 [![تارنمای رسمی](https://img.shields.io/badge/website-howlinuxworks.ir-0e3a44.svg)](https://howlinuxworks.ir)
 [![پروانه: CC BY-NC-ND 4.0](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
-![زبان](https://img.shields.io/badge/language-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-informational.svg)
+![زبان](https://img.shields.io/badge/language-Persian-informational.svg)
 
 [دانلود PDF](https://github.com/linux-command-line/how-linux-works-fa/releases/latest/download/how-linux-works-fa.pdf) · [تارنمای رسمی](https://howlinuxworks.ir) · [واژه‌نامه](docs/glossary.md) · [مشارکت](CONTRIBUTING.md) · [English](README.en.md)
 
