@@ -1,0 +1,8 @@
+PyYAML==6.0.3
+pypdf==6.17.0
+pymupdf==2.3
+playwright==1.63.0
+# برای بازسازی جلد و شکل‌ها
+uharfbuzz==0.57.0
+fonttools==4.67.0
+brotli==1.2.1

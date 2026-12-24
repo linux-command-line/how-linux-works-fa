@@ -1,0 +1,22 @@
+title_en: "How Linux Works: What Every Superuser Should Know"
+edition_en: "3rd Edition"
+title_fa: "لینوکس چگونه کار می‌کند؟"
+subtitle_fa: "آنچه هر ابرکاربر باید بداند"
+author: "Brian Ward"
+author_fa: "برایان وارد"
+original_publisher: "No Starch Press"
+original_isbn: "978-1-7185-0040-2"
+original_isbn_ebook: "978-1-7185-0041-9"
+copyright_year: 2021
+translator: "محمد مهدی‌نژاد"
+translator_en: "Mohammad Mehdinejad"
+translator_email: "MohammadMehdinejad@Proton.Me"
+language: fa
+website: "howlinuxworks.ir"
+direction: rtl
+license:
+  variant: "CC BY-NC-ND 4.0"
+  url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+fonts: {text: "Vazirmatn", code: "JetBrains Mono"}
+page: {trim_mm: [170, 240], binding: right}
+spine_mm: 35           # 726 text pages; confirm with the printer for the chosen paper

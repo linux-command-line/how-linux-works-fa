@@ -1,0 +1,609 @@
+# برابر فارسی مدخل‌های نمایه (کلید: متن انگلیسی هر جزء در نمایهٔ منبع).
+# مقدارهایی که در واژه‌نامه هستند خودکار برداشته می‌شوند؛ این پرونده بر آن‌ها اولویت دارد.
+# هر قطعهٔ لاتین در مقدار خودکار در قطعهٔ LTR گذاشته می‌شود.
+# «keep» فهرست جزءهایی است که لاتین می‌مانند (نام محصول، فرمان، اختصار).
+keep:
+  - glob
+  - AFS (Andrew File System)
+  - ALSA (Advanced Linux Sound Architecture)
+  - ARP (Address Resolution Protocol)
+  - autoconf
+  - Autotools
+  - GNU Autotools
+  - Avahi
+  - bash
+  - bpfilter
+  - Btrfs
+  - BusyBox
+  - cgroup
+  - Chrome OS
+  - CIDR (Classless Inter-Domain Routing)
+  - CMake
+  - Wayland
+  - coreboot
+  - coreutils
+  - cron
+  - DHCP (Dynamic Host Configuration Protocol)
+  - dmesg
+  - DNS (Domain Name Service)
+  - dnsmasq
+  - Docker
+  - DPMS (Display Power Management Signaling)
+  - efilinux
+  - Emacs
+  - ESP (EFI System Partition)
+  - euid
+  - exec
+  - ext4
+  - ext2/ext3/ext4
+  - fail2ban
+  - FHS (Filesystem Hierarchy Standard)
+  - fsuid
+  - FUSE (File System in User Space)
+  - Ghostscript
+  - GPT (Globally Unique Identifier Partition Table)
+  - insmod
+  - initramfs
+  - initrd
+  - IPP (Internet Print Protocol)
+  - Java
+  - journald
+  - Kerberos
+  - Kubernetes
+  - LAN (local area network)
+  - LBA (Logical Block Addressing)
+  - LDAP (Lightweight Directory Access Protocol)
+  - libata
+  - libinput
+  - LLMNR (Link-Local Multicast Name Resolution)
+  - LLVM project
+  - localhost
+  - Samba
+  - Makefile
+  - MBR (Master Boot Record)
+  - MMU (memory management unit)
+  - NAT (Network Address Translation)
+  - NDP (Neighbor Discovery Protocol)
+  - Netplan
+  - NetworkManager
+  - nftables
+  - NIS (Network Information Service)
+  - NTP (Network Time Protocol)
+  - NVMe (Non-Volatile Memory Express)
+  - OpenWRT
+  - OSS (Open Sound System)
+  - PAM (Pluggable Authentication Modules)
+  - Perl
+  - Pico
+  - plymouth
+  - Podman
+  - PostScript
+  - pulseaudio
+  - PV (physical volume)
+  - Python
+  - RIP (Raster Image Processor)
+  - RPC (remote procedure call)
+  - ruid
+  - SCons
+  - SCSI (Small Computer System Interface)
+  - SSD (solid-state disk)
+  - SSH (secure shell)
+  - stderr
+  - stdin
+  - stdio
+  - stdout
+  - sysfs
+  - syscall
+  - syslog
+  - systemd-boot
+  - systemd-resolved
+  - TCP (Transmission Control Protocol)
+  - timesyncd
+  - TLS (Transport Layer Security)
+  - uevent
+  - udevd
+  - udisksd
+  - UDP (User Datagram Protocol)
+  - UEFI (Unified Extensible Firmware Interface)
+  - UTC (Universal Coordinated Time)
+  - UUID (Universally Unique Identifier)
+  - UUID (universally unique identifier)
+  - VFS (Virtual File System)
+  - VirtualBox
+  - WEP (Wired Equivalent Privacy)
+  - Weston
+  - WPA (WiFi Protected Access)
+  - XKB (X keyboard extension)
+  - X Window System
+  - X event
+  - XDG Desktop Entry
+  - Yacc
+  - devtmpfs
+  - squashfs
+  - tmpfs
+  - proc
+  - tempfs
+  - LV (logical volume)
+  - LVM (Logical Volume Manager)
+  - IP (internet protocol)
+  - resolved
+  - system-resolved
+  - nobody (user)
+  - D-Bus
+  - NFS (Network File System)
+  - ID (in shell)
+  - TAP interface
+  - SCSI
+  - UEFI
+  - UTC
+  - NFS
+  - DNS
+  - TLS
+  - TCP
+  - SSH
+  - PAM
+  - IP
+  - LVM
+  - UUID
+  - ESP
+  - sudo
+terms:
+  current: جاری
+  parent: والد
+  redirect command input from: تغییر مسیر ورودی فرمان از
+  redirect command output to: تغییر مسیر خروجی فرمان به
+  administrator: مدیر سامانه
+  alias: نام مستعار
+  Apple partition: پارتیشن Apple
+  network: شبکه
+  archive: بایگانی
+  table of contents: فهرست محتویات
+  testing: آزمودن
+  boot partition: پارتیشن بوت
+  device: دستگاه
+  block: بلوکی
+  messages: پیام‌ها
+  network configuration: پیکربندی شبکه
+  chainloading: زنجیره‌بارگذاری
+  filesystem access: دسترسی به سامانهٔ پرونده
+  internals: ساز و کار درونی
+  multi-stage: چندمرحله‌ای
+  system other than Linux: سامانهٔ غیرلینوکسی
+  basic use: کاربرد پایه
+  Bourne Shell: پوستهٔ Bourne
+  Bourne-again: Bourne-again
+  building software: ساختن نرم‌افزار
+  bus error: خطای گذرگاه
+  creating: ساختن
+  listing: فهرست‌گیری
+  version 1: نسخهٔ ۱
+  version 2: نسخهٔ ۲
+  character: نویسه‌ای
+  child process: فرایند فرزند
+  child: فرزند
+  permissions: مجوزهای دسترسی
+  clobber: رونویسی ناخواسته (clobber)
+  clock: ساعت
+  cloud services: سرویس‌های ابری
+  cloud storage: ذخیره‌سازی ابری
+  command-line editing: ویرایش خط فرمان
+  command substitution: جایگزینی فرمان
+  compiling: کامپایل‌کردن
+  compress: فشرده‌سازی
+  concatenate (files): به‌هم‌چسباندن (پرونده‌ها)
+  building: ساختن
+  definition: تعریف
+  image: ایمیج
+  limitations: محدودیت‌ها
+  networking: شبکه‌بندی
+  operation: شیوهٔ کار
+  privilege requirements: نیازمندی‌های امتیاز
+  purpose: هدف
+  rootless: بدون root
+  running: اجرا
+  storing data: ذخیرهٔ داده
+  controlling terminal: پایانهٔ کنترل‌کننده
+  load: بار
+  multiple: چندگانه
+  performance: کارایی
+  time: زمان
+  cylinder (disk): سیلندر (دیسک)
+  instance: نمونه
+  monitoring: پایش
+  systemd unit: واحد systemd
+  default user settings: تنظیمات پیش‌فرض کاربر
+  desktop: رومیزی
+  desktop background: پس‌زمینهٔ رومیزی
+  Desktop Bus: گذرگاه رومیزی
+  audio: صدا
+  creating file: ساختن پرونده
+  disk: دیسک
+  driver: درایور
+  finding: یافتن
+  information: اطلاعات
+  initialization: مقداردهی اولیه
+  major and minor numbers: شماره‌های اصلی و فرعی
+  monitor: نمایشگر
+  name: نام
+  node: گره
+  optical: نوری
+  parallel: موازی
+  named: نام‌دار
+  serial: سریال
+  types: انواع
+  change: تغییر
+  create: ساختن
+  errors: خطاها
+  hierarchy: سلسله‌مراتب
+  home: خانگی
+  internal structure: ساختار درونی
+  listing contents: فهرست‌کردن محتویات
+  remove: حذف
+  buffer and cache: بافر و حافظهٔ نهان
+  capacity: ظرفیت
+  format: قالب
+  creating table: ساختن جدول
+  geometry: هندسه
+  monitoring usage: پایش مصرف
+  raw access: دسترسی خام
+  scheduling priority: اولویت زمان‌بندی
+  schematic: طرح‌واره
+  solid state: حالت‌جامد
+  swap: مبادله
+  usage: مصرف
+  virtual: مجازی
+  display modes: حالت‌های نمایش
+  log: گزارش
+  documentation: مستندات
+  Domain Name Service: سرویس نام دامنه
+  Dynamic Host Configuration Protocol (DHCP): پروتکل پیکربندی پویای میزبان (DHCP)
+  elapsed time: زمان سپری‌شده
+  encryption: رمزگذاری
+  EOF (end-of-file) message: پیام EOF (پایان پرونده)
+  error message: پیام خطا
+  Ethernet: اترنت
+  bridge: پل
+  wireless: بی‌سیم
+  compare with another file: مقایسه با پروندهٔ دیگر
+  copy: رونوشت
+  file transfer: انتقال پرونده
+  create empty: ساختن پروندهٔ خالی
+  delete: حذف
+  descriptor: توصیف‌گر
+  details: جزئیات
+  dot: نقطه‌دار
+  find: یافتن
+  find text in: یافتن متن در
+  group: گروه
+  link: پیوند
+  mode: حالت
+  move: جابه‌جایی
+  open: بازکردن
+  owner: مالک
+  regular: عادی
+  rename: تغییر نام
+  sharing across a network: اشتراک‌گذاری در شبکه
+  sharing with other users: اشتراک‌گذاری با کاربران دیگر
+  temporary: موقت
+  test: آزمون
+  type: نوع
+  update timestamp: به‌روزرسانی مهر زمانی
+  choosing method: انتخاب روش
+  with Python: با Python
+  boot loader access: دسترسی بوت‌لودر
+  checking: بررسی
+  currently attached: متصل‌شده در حال حاضر
+  mounting: سوارشدن
+  mount options: گزینه‌های سوار کردن
+  overlay: هم‌پوشان
+  repairing: تعمیر
+  resizing: تغییر اندازه
+  Filesystem Hierarchy Standard (FHS): استاندارد سلسله‌مراتب سامانهٔ پرونده (FHS)
+  finding appropriate command: یافتن فرمان مناسب
+  rule: قاعده
+  strategy: راهبرد
+  folder: پوشه
+  frame (Ethernet): قاب (اترنت)
+  boot command: فرمان بوت
+  configuration: پیکربندی
+  devices: دستگاه‌ها
+  installing: نصب
+  menu: منو
+  on removable media: روی رسانهٔ جداشدنی
+  guest (operating system): مهمان (سیستم‌عامل)
+  hardware operation: کار سخت‌افزار
+  locating: مکان‌یابی
+  help: راهنما
+  I/O monitoring: پایش ورودی/خروجی
+  include file: پروندهٔ گنجاندنی
+  info (GNU): info (گنو)
+  identifying: شناسایی
+  process tracking: ردگیری فرایند
+  System V: System V
+  System V sequence: توالی System V
+  Upstart: Upstart
+  installing software: نصب نرم‌افزار
+  interactive shell: پوستهٔ تعاملی
+  interface ID (IPv6): شناسهٔ رابط (IPv6)
+  address: نشانی
+  filter: پالایه
+  forwarding: بازارسال
+  masquerading: نقاب‌زنی
+  table: جدول
+  as a resource: به‌منزلهٔ منبع
+  boot messages: پیام‌های بوت
+  disk buffer and cache: بافر و حافظهٔ نهان دیسک
+  disk I/O system: سامانهٔ ورودی/خروجی دیسک
+  image location: مکان ایمیج
+  modules: ماژول‌ها
+  interface: رابط
+  parameters: پارامترها
+  reading partition table: خواندن جدول پارتیشن
+  reading table: خواندن جدول
+  ring buffer: بافر حلقوی
+  SCSI subsystem: زیرسامانهٔ SCSI
+  space: فضا
+  keyboard: صفحه‌کلید
+  layer: لایه
+  level: سطح
+  in user space: در فضای کاربر
+  linking against: پیوند با
+  shared: اشتراکی
+  static: ایستا
+  Lightweight Directory Access Protocol (LDAP): پروتکل سبک دسترسی به دایرکتوری (LDAP)
+  count: شمار
+  farm: مجموعهٔ پیوندها
+  hard: سخت
+  symbolic: نمادین
+  listening (on network port): گوش‌دادن (روی درگاه شبکه)
+  loadable kernel modules: ماژول‌های هستهٔ بارشدنی
+  local area network (LAN): شبکهٔ محلی (LAN)
+  facility/severity/priority: دسته/شدت/اولویت
+  message: پیام
+  unit log: گزارش واحد
+  Logical Volume Manager (LVM): مدیر حجم منطقی (LVM)
+  loop: حلقه
+  advantages: مزایا
+  constructing system: ساختن سامانه
+  creating filesystem: ساختن سامانهٔ پرونده
+  device names: نام دستگاه‌ها
+  implementation: پیاده‌سازی
+  logical volume, arrangement: حجم منطقی، چیدمان
+  logical volume, creating: حجم منطقی، ساختن
+  logical volume, removing: حجم منطقی، حذف
+  physical volume, creating: حجم فیزیکی، ساختن
+  physical volume, metadata: حجم فیزیکی، فراداده
+  scanning volumes: پویش حجم‌ها
+  volume group, creating: گروه حجم، ساختن
+  memory: حافظه
+  dependency: وابستگی
+  organization: سازمان‌دهی
+  separator: جداکننده
+  standard target: هدف استاندارد
+  staying up-to-date: به‌روز ماندن
+  target: هدف
+  insufficient: ناکافی
+  management: مدیریت
+  page: صفحه
+  problems: مشکل‌ها
+  protection: حفاظت
+  mouse: موشواره
+  client: کارخواه
+  network configuration manager: مدیر پیکربندی شبکه
+  connection: اتصال
+  prefix: پیشوند
+  private: خصوصی
+  route: مسیر
+  security: امنیت
+  server: سرور
+  simple: ساده
+  stack: پشته
+  troubleshooting: عیب‌یابی
+  wireless network: شبکهٔ بی‌سیم
+  Network Address Translation (NAT): ترجمهٔ نشانی شبکه (NAT)
+  Network Information Service (NIS): سرویس اطلاعات شبکه (NIS)
+  network mask: ماسک شبکه
+  mask: ماسک
+  Network Time Protocol (NTP): پروتکل زمان شبکه (NTP)
+  operating system–level virtualization: مجازی‌سازی در سطح سیستم‌عامل
+  alignment: تراز
+  altering table: تغییر جدول
+  Apple: Apple
+  extended: توسعه‌یافته
+  logical: منطقی
+  primary: اصلی
+  system ID: شناسهٔ سامانه
+  viewing: مشاهده
+  Windows: Windows
+  password: گذرواژه
+  password change: تغییر گذرواژه
+  password file: پروندهٔ گذرواژه
+  path: مسیر
+  command: فرمان
+  absolute: مطلق
+  relative: نسبی
+  pathname: نام مسیر
+  pattern matching: تطبیق الگو
+  bits: بیت‌ها
+  changing: تغییر
+  default: پیش‌فرض
+  execute: اجرا
+  other: دیگران
+  preserving: حفظ
+  read: خواندن
+  user: کاربر
+  world: همگان
+  write: نوشتن
+  physical volume (PV): حجم فیزیکی (PV)
+  Pluggable Authentication Modules (PAM): ماژول‌های احراز هویت قابل‌پیوست (PAM)
+  predictable network interface device name: نام دستگاه رابط شبکهٔ قابل‌پیش‌بینی
+  printing: چاپ
+  accounting: حسابداری
+  background: پس‌زمینه
+  blocked: مسدود
+  continue: ادامه
+  grouping: گروه‌بندی
+  log messages: پیام‌های گزارش
+  open files: پرونده‌های باز
+  ready to run: آمادهٔ اجرا
+  starting new: شروع فرایند تازه
+  status: وضعیت
+  stop: توقف
+  terminate: پایان‌دادن
+  tracking: ردگیری
+  unexpected termination: پایان ناگهانی
+  public key encryption: رمزگذاری با کلید عمومی
+  redraw display: بازترسیم نمایش
+  regular file: پروندهٔ عادی
+  remote login: ورود از راه دور
+  rescue image or CD: ایمیج یا CD نجات
+  resource: منبع
+  limiting: محدودکردن
+  utilization: بهره‌برداری
+  resource monitoring: پایش منابع
+  reverse isearch: جست‌وجوی افزایشی معکوس
+  running programs as: اجرای برنامه‌ها به‌عنوان
+  compression: فشرده‌سازی
+  copying from remote host: رونوشت از میزبان راه دور
+  copying to remote host: رونوشت به میزبان راه دور
+  exact copy: رونوشت دقیق
+  excluding files: حذف پرونده‌ها
+  verifying transfer: بررسی انتقال
+  runtime-based virtualization: مجازی‌سازی مبتنی بر زمان اجرا
+  runtime information: اطلاعات زمان اجرا
+  scheduling tasks: زمان‌بندی کارها
+  scripting language: زبان اسکریپت‌نویسی
+  generic: عمومی
+  listing device information: فهرست‌کردن اطلاعات دستگاه
+  secure shell: پوستهٔ امن
+  application: برنامه
+  in command path: در مسیر دستورها
+  segmentation fault: خطای قطعه‌بندی
+  server role: نقش سرور
+  setuid: setuid
+  shadow password: گذرواژهٔ سایه
+  system calls: فراخوان‌های سیستمی
+  trace: ردگیری
+  editing commands: فرمان‌های ویرایش
+  quoting: نقل‌قول
+  special variable: متغیر ویژه
+  variable: متغیر
+  window: پنجره
+  arguments: آرگومان‌ها
+  arithmetic: محاسبهٔ عددی
+  conditional: شرطی
+  include: گنجاندن
+  reading user input: خواندن ورودی کاربر
+  string test: آزمون رشته
+  shortcut: میان‌بر
+  in shell script: در اسکریپت پوسته
+  Small Computer System Interface: رابط سامانهٔ رایانهٔ کوچک
+  Unix domain: دامنهٔ یونیکس
+  socket unit: واحد سوکت
+  sound: صدا
+  special characters: نویسه‌های ویژه
+  splash screen: صفحهٔ آغازین
+  standard I/O: ورودی/خروجی استاندارد
+  startup: راه‌اندازی
+  example: مثال
+  order: ترتیب
+  state: وضعیت
+  stateless (network) configuration: پیکربندی (شبکهٔ) بدون حالت
+  edit: ویرایش
+  search: جست‌وجو
+  choosing: انتخاب
+  routing between: مسیریابی میان
+  activating unit: فعال‌کردن واحد
+  conditional dependencies: وابستگی‌های شرطی
+  creating (adding) unit: ساختن (افزودن) واحد
+  deactivating unit: غیرفعال‌کردن واحد
+  enabling unit: فعال‌سازی واحد
+  mount unit: واحد سوار کردن
+  on-demand resource: منبع برحسب تقاضا
+  parallel unit activation: فعال‌سازی موازی واحدها
+  reload unit configuration: بارگذاری مجدد پیکربندی واحد
+  service unit: واحد سرویس
+  System V compatibility: سازگاری با System V
+  target unit: واحد هدف
+  unit cgroup: cgroup واحد
+  unit listing: فهرست واحدها
+  unit startup order: ترتیب راه‌اندازی واحدها
+  unit status: وضعیت واحد
+  system time: زمان سیستم
+  System V init: System V init
+  system virtual machine: ماشین مجازی سیستمی
+  filtering: پالایش
+  interacting with service: تعامل با سرویس
+  wrapper: پوششی
+  text editor: ویرایشگر متن
+  text search: جست‌وجوی متن
+  time (of day): زمان (ساعت روز)
+  time zone: منطقهٔ زمانی
+  configuration and rules: پیکربندی و قاعده‌ها
+  event: رویداد
+  Transmission Control Protocol: پروتکل کنترل انتقال
+  Transport Layer Security: امنیت لایهٔ انتقال
+  Universal Coordinated Time (UTC): زمان جهانی هماهنگ (UTC)
+  Universally Unique Identifier (UUID): شناسهٔ یکتای جهانی (UUID)
+  unlink: حذف پیوند
+  relationship to SCSI: رابطه با SCSI
+  user authentication: احراز هویت کاربر
+  user authorization: مجوزدهی به کاربر
+  User Datagram Protocol (UDP): پروتکل دیتاگرام کاربر (UDP)
+  user environment: محیط کاربر
+  user identification: شناسایی کاربر
+  userland: فضای کاربر (userland)
+  user process: فرایند کاربر
+  and filesystems: و سامانه‌های پرونده
+  and LVM: و LVM
+  and user IDs: و شناسه‌های کاربر
+  creating filesystems in: ساختن سامانهٔ پرونده در
+  start: شروع
+  virtual disk: دیسک مجازی
+  virtual interface (network): رابط مجازی (شبکه)
+  wallpaper: کاغذدیواری
+  warning messages: پیام‌های هشدار
+  input: ورودی
+  X compatibility: سازگاری با X
+  web server: سرور وب
+  printer sharing: اشتراک‌گذاری چاپگر
+  WiFi Protected Access (WPA): دسترسی محافظت‌شدهٔ WiFi (WPA)
+  Wired Equivalent Privacy (WEP): محرمانگی هم‌ارز سیمی (WEP)
+  windowing system (determining): سامانهٔ پنجره‌ای (تشخیص)
+  diagnostics: عیب‌یابی
+  display: نمایش
+  preferences: ترجیحات
+  Wayland compatibility: سازگاری با Wayland
+  shared library: کتابخانهٔ اشتراکی
+  unit: واحد
+  user ID: شناسهٔ کاربر
+  system clock: ساعت سیستم
+  zombie: زامبی
+  control group: گروه کنترل
+  cgroup (control group): cgroup (گروه کنترل)
+  swap space: فضای مبادله
+  Domain Name System: سامانهٔ نام دامنه
+  disk (*continued*): دیسک
+  Unified Extensible Firmware Interface: رابط یکپارچهٔ توسعه‌پذیر سفت‌افزار
+  controlling: کنترل
+  secure boot: بوت امن
+  temporary file: پروندهٔ موقت
+  "`stat` command": فرمان `stat`
+  "`stat()` system call": فراخوان سیستمی `stat()`
+  "`Requisite` dependency": وابستگی `Requisite`
+  "`Wants` dependency": وابستگی `Wants`
+  "`Conflicts` dependency": وابستگی `Conflicts`
+  "`Requires` dependency": وابستگی `Requires`
+overrides:
+  # جزء مبهم بسته به مدخل اصلی؛ کلید: «مدخل اصلی > جزء»
+  "kernel > load": بارگذاری
+  "CPU > load": بار
+  "directory > root": ریشه
+  "inode > root": ریشه
+  "user > root": root
+  "GRUB > root": root
+  "directory > parent": والد
+  "process > parent": والد
+  "file > device": دستگاه
+  "kernel > boot": بوت
+  "MBR (Master Boot Record) > boot": بوت

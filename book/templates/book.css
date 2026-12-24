@@ -1,0 +1,120 @@
+/* Persian edition: Vazirmatn (static instances) for text, JetBrains Mono for code. */
+@font-face{font-family:"Vazirmatn";font-weight:400;src:url("../assets/fonts/Vazirmatn-Regular.ttf")}
+@font-face{font-family:"Vazirmatn";font-weight:500;src:url("../assets/fonts/Vazirmatn-Medium.ttf")}
+@font-face{font-family:"Vazirmatn";font-weight:700;src:url("../assets/fonts/Vazirmatn-Bold.ttf")}
+@font-face{font-family:"Vazirmatn";font-weight:800;src:url("../assets/fonts/Vazirmatn-ExtraBold.ttf")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;src:url("../assets/fonts/jetbrains-mono-latin-400-normal.woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:700;src:url("../assets/fonts/jetbrains-mono-latin-700-normal.woff2")}
+/* arrows, box pieces and the numbered code callouts, which neither face above provides */
+@font-face{font-family:"HLW Symbols";src:url("../assets/fonts/symbols-mono.ttf");unicode-range:U+2190-21FF,U+2300-2318,U+231A-23FF,U+2500-259F}
+@font-face{font-family:"HLW Symbols";src:url("../assets/fonts/symbols-marks.ttf");unicode-range:U+2319,U+2776-277F}
+
+:root{--ink:#1b1b1f;--muted:#5d5f68;--rule:#c9cbd3;--accent:#1f4e8c;--code-bg:#f4f5f8;--note-bg:#eef3fa;--warn-bg:#fdf1ec;--warn:#b3401a}
+@page{size:170mm 240mm;margin:20mm 18mm 24mm 22mm;}
+@page :left {margin-right:22mm;margin-left:18mm}   /* page 1 is :left when the page progression is right-to-left; the binding is on the right */
+@page :right{margin-left:22mm;margin-right:18mm}
+
+html{direction:rtl;font-family:"Vazirmatn","HLW Symbols",sans-serif;font-size:10.5pt;line-height:1.95;color:var(--ink);
+  font-variant-numeric:normal;text-align:justify;hyphens:none;orphans:3;widows:3}
+body{margin:0}
+h1,h2,h3,h4{font-family:"Vazirmatn";color:var(--ink);break-after:avoid-page;line-height:1.5;text-align:right}
+h1{font-weight:800;font-size:24pt;margin:0 0 14mm}
+h2{font-weight:700;font-size:15pt;margin:9mm 0 3mm}
+h3{font-weight:700;font-size:12.5pt;margin:6mm 0 2mm}
+h4{font-weight:700;font-size:11pt;margin:4mm 0 1mm}
+p{margin:0 0 3mm}
+ul,ol{margin:0 0 3mm;padding-inline-start:7mm}
+ol{list-style-type:persian}
+li{margin-bottom:1mm}
+strong{font-weight:700} em{font-style:normal;font-weight:500;color:var(--accent)}
+
+/* code and every other LTR island are isolated from the surrounding bidi context */
+code,kbd,samp{direction:ltr;unicode-bidi:isolate;font-family:"JetBrains Mono","HLW Symbols",monospace;font-size:8.8pt}
+/* names, abbreviations and titles in Latin keep the text face; italic LTR islands are paths and file names and use the code face */
+.ltr{direction:ltr;unicode-bidi:isolate;font-family:"Vazirmatn","HLW Symbols",sans-serif}
+.ltr em{font-family:"JetBrains Mono","HLW Symbols",monospace;font-size:8.8pt}
+code{background:var(--code-bg);padding:0 1.2mm;border-radius:1mm;white-space:pre-wrap;overflow-wrap:break-word}
+pre{direction:ltr;text-align:left;unicode-bidi:isolate;background:var(--code-bg);border:.3pt solid var(--rule);
+  border-radius:1.5mm;padding:3mm 4mm;margin:3mm 0 4mm;font:400 8.3pt/1.55 "JetBrains Mono","HLW Symbols",monospace;
+  white-space:pre-wrap;overflow-wrap:anywhere;break-inside:avoid-page}
+pre.long{break-inside:auto}
+pre.wide{font-size:7pt}
+pre.wider{font-size:6.1pt}
+h2.repeat{display:none}
+.tp-website{margin-top:6mm;text-align:center;font-weight:700}
+pre .nb{white-space:nowrap}
+/* code must show exactly the typed characters: no ligatures (this follows the font shorthands, which reset it) */
+code,kbd,samp,pre,pre code,.ltr em{font-variant-ligatures:none}
+pre code{background:none;padding:0;font-size:inherit;word-break:normal;white-space:inherit}
+pre b{font-weight:700}
+
+.note,.warning{border-inline-start:1.2mm solid var(--accent);background:var(--note-bg);padding:2.5mm 4mm;margin:3mm 0 4mm;break-inside:avoid-page;border-radius:1mm}
+.warning{border-inline-start-color:var(--warn);background:var(--warn-bg)}
+.note>:last-child,.warning>:last-child{margin-bottom:0}
+
+figure{margin:4mm 0;text-align:center;break-inside:avoid-page}
+figure img{max-width:100%;height:auto}
+figcaption{font-size:9pt;color:var(--muted);margin-top:1.5mm;text-align:center}
+table{border-collapse:collapse;width:100%;margin:3mm 0 4mm;font-size:9.5pt;break-inside:avoid-page}
+th,td{border:.3pt solid var(--rule);padding:1.5mm 2.5mm;text-align:right;vertical-align:top}
+th{background:var(--code-bg);font-weight:700}
+.footnotes{font-size:8.8pt;color:var(--muted);border-top:.3pt solid var(--rule);margin-top:6mm}
+.chapter{break-before:page}
+
+/* front-matter page that must stay on a single page (translator's note) */
+.onepage{font-size:9.8pt;line-height:1.8}
+.onepage h1{font-size:19pt;margin-bottom:6mm}
+.onepage p{margin-bottom:2.2mm}
+
+.sidebar{background:#f1f2f5;border:.5pt solid var(--rule);border-radius:2mm;padding:3mm 5mm;margin:4mm 0 5mm;break-inside:avoid-page}
+.sidebar h4{margin-top:0;font-size:10pt;text-align:center}
+.listing{margin:3mm 0 4mm;break-inside:avoid-page}
+.listing>p:first-child{break-after:avoid-page}
+.listing>p:first-child{font-size:9pt;color:var(--muted);margin-bottom:1mm}
+pre i,code i{font-style:italic}
+img.opener,.opener{display:none}
+
+/* labels and captions */
+.lbl{font-weight:700;color:var(--ink);margin-inline-end:1mm}
+caption{caption-side:top;font-size:9pt;color:var(--muted);text-align:right;margin-bottom:1.5mm}
+.listing>p.cap{font-size:9pt;color:var(--muted);margin-bottom:1mm}
+.footnotes hr{display:none}
+.footnotes ol{padding-inline-start:5mm}
+a.footnote-back{display:none}
+a.footnote-ref{text-decoration:none;color:var(--accent)}
+a.footnote-ref sup{font-size:.75em;vertical-align:super;line-height:0}
+.unit:first-child.chapter{break-before:auto}
+
+/* bibliography: titles are ordinary italic Latin text, not file paths; entries run left to right with a hanging indent, the Persian words inside them stay right-to-left */
+#bibliography ~ p{direction:ltr;text-align:left;padding-left:1.6em;text-indent:-1.6em;overflow-wrap:anywhere}
+#bibliography ~ p .ltr em{font-family:"Vazirmatn","HLW Symbols",sans-serif;font-style:italic;font-weight:400;font-size:inherit;color:inherit}
+.rtl{direction:rtl;unicode-bidi:isolate}
+
+/* title page, rights page and contents */
+.titlepage{break-before:auto;text-align:center;padding-top:26mm}
+.titlepage p{margin:0;text-align:center}
+.tp-title{font-size:27pt;font-weight:800;line-height:1.6}
+.tp-subtitle{font-size:13pt;font-weight:500;color:var(--muted);margin-top:4mm}
+.tp-original{font-size:10pt;color:var(--muted);margin-top:18mm;padding-top:6mm;border-top:.6pt solid var(--rule)}
+.tp-author{font-size:14pt;font-weight:700;margin-top:16mm}
+.tp-translator{font-size:13pt;font-weight:500;margin-top:30mm}
+.rights{break-before:page;font-size:8.8pt;line-height:1.85}
+.rights p{margin-bottom:3mm}
+.rights em{color:inherit}
+.ltr-block{direction:ltr;text-align:left;unicode-bidi:isolate}
+.draft{border:1pt solid var(--warn);background:var(--warn-bg);color:var(--warn);padding:2mm 4mm;margin-bottom:3mm;border-radius:1mm}
+.draft p{margin:0}
+.toc p{margin:0;text-align:right}
+.toc a{color:inherit;text-decoration:none}
+.toc em{color:inherit}
+.toc-1{font-weight:800;font-size:11pt;margin-top:4mm;border-bottom:.4pt solid var(--rule);break-after:avoid-page}
+.toc-2{font-weight:500;font-size:9.5pt;margin-top:.8mm}
+.toc-3{font-size:8.8pt;color:var(--muted);padding-inline-start:6mm}
+.toc .pg{float:left}
+
+a.self,a.xref,a.pgref{color:inherit;text-decoration:none}
+table.long{break-inside:auto}
+table.long tr{break-inside:avoid}
+table.long caption{break-after:avoid-page}
+.sidebar.long{break-inside:auto;box-decoration-break:clone}
+.sidebar h4{break-after:avoid-page}

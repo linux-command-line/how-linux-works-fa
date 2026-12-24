@@ -1,0 +1,22 @@
+cff-version: 1.2.1
+message: "If you refer to this translation, please cite it as below."
+title: "لینوکس چگونه کار می‌کند؟ (How Linux Works, Persian translation)"
+type: software
+license: CC-BY-NC-ND-4.0
+authors:
+  - family-names: Mehdinejad
+    given-names: Mohammad
+    email: MohammadMehdinejad@Proton.Me
+version: 1.2.1
+date-released: 2026-12-23
+url: "https://howlinuxworks.ir"
+repository-code: "https://github.com/linux-command-line/how-linux-works-fa"
+references:
+  - type: book
+    title: "How Linux Works: What Every Superuser Should Know"
+    authors:
+      - family-names: Ward
+        given-names: Brian
+    edition: "3"
+    year: 2021
+    isbn: "978-1-7185-0040-2"
