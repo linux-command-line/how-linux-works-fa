@@ -6,7 +6,7 @@
 
 **آنچه هر ابرکاربر باید بداند — ترجمهٔ فارسی How Linux Works، ویراست سوم**
 
-[![دانلود PDF](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-PDF-ffb23f?style=for-the-badge)](https://github.com/linux-command-line/how-linux-works-fa/releases/latest/download/how-linux-works-fa.pdf)
+[![Download PDF](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-PDF-ffb23f?style=for-the-badge)](https://github.com/linux-command-line/how-linux-works-fa/releases/latest/download/how-linux-works-fa.pdf)
 
 [![تارنمای رسمی](https://img.shields.io/badge/website-howlinuxworks.ir-0e3a44.svg)](https://howlinuxworks.ir)
 [![پروانه: CC BY-NC-ND 4.0](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
