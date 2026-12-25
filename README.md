@@ -16,7 +16,7 @@
 
 </div>
 
-<div dir="rtl" style="text-align: center">
+<div dir="rtl" align="center">
 
 ## دربارهٔ کتاب
 
